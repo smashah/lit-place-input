@@ -1,5 +1,15 @@
 {
   "name": "lit-place-input",
+  "files": [
+    "index.js",
+    "lit-place-input.js",
+    "lib/LitPlaceInput.js",
+    "lib/LitPlaceInput.d.ts",
+    "lib/LitPlaceInput.js.map",
+    "lib/LitPlaceInput.d.ts.map",
+    "custom-elements.json",
+    "screenshot.png"
+  ],
   "version": "1.0.9",
   "description": "A simple and fully customizable place autocomplete component extending @mwc-textfield, following open-wc recommendations",
   "author": "Mohammed Shah <@smashah>",

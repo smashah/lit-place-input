@@ -14,14 +14,14 @@ describe('LitPlaceInput', () => {
 
   it('has a default label "Choose Place" with valid api key', async () => {
     const el = await fixture(html`
-      <lit-place-input .apiKey=${"AIzaSyCQjwnft-x6cXQYDkGNYBzaevanW3mVNBA"} ></lit-place-input>
+      <lit-place-input .apiKey=${"YOUR_GOOGLE_MAPS_API_KEY"} ></lit-place-input>
     `);
     expect(el.label).to.equal('Choose Place');
   });
 
   it('can override the label via attribute', async () => {
     const el = await fixture(html`
-      <lit-place-input .apiKey=${"AIzaSyCQjwnft-x6cXQYDkGNYBzaevanW3mVNBA"} label="attribute label" ></lit-place-input>
+      <lit-place-input .apiKey=${"YOUR_GOOGLE_MAPS_API_KEY"} label="attribute label" ></lit-place-input>
     `);
 
     expect(el.label).to.equal('attribute label');

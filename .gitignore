@@ -18,3 +18,14 @@
 # build
 /_site/
 /dist/
+
+# Local secrets
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.runtimeconfig*.json
+!.env.example
+!.env.sample
+!.env.template
+!.dev.vars.example
